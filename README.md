@@ -1,6 +1,6 @@
 # Anton Buyanovski
 
-**Software Quality Assurance and Test Automation**
+**QA Automation | Python · Playwright · Selenium · API Testing**
 
 Las Vegas, NV · Open to Washington relocation
 
@@ -12,7 +12,7 @@ Las Vegas, NV · Open to Washington relocation
 
 ## Professional Summary
 
-QA and technical operations professional with experience in equipment audits, troubleshooting, and loss prevention. Builds Python UI tests with Playwright, Selenium, and pytest and runs them in GitHub Actions. Experienced in comparing results against requirements, investigating discrepancies, and documenting issues for follow-up.
+QA automation and technical quality professional who builds Python test suites, validates application behavior across UI and API layers, and investigates defects. Hands-on portfolio experience with Playwright, Selenium, pytest, and GitHub Actions, backed by professional experience auditing 100+ devices per shift and resolving data and compliance discrepancies.
 
 ## Core Skills
 
@@ -27,9 +27,9 @@ QA and technical operations professional with experience in equipment audits, tr
 
 *Independent portfolio project | Python, Playwright, pytest | 2026*
 
-- Automated customer registration, valid login, and invalid-login scenarios using Playwright browser actions and assertions.
-- Generated unique usernames and saved test credentials for later login checks. Added assertions for registration confirmation, page URLs, and authenticated account navigation.
-- Set up headless Chromium runs in GitHub Actions and documented unexpected login behavior, including expected results, actual results, and the failed assertion.
+- Built six automated UI scenarios covering registration, authentication, bill payments, savings accounts, and transfers; parameterized invalid payments for nine pytest cases.
+- Combined UI actions with authenticated API checks to verify balances and transaction history, including precise monetary assertions.
+- Configured headless Chromium CI in GitHub Actions and documented two invalid-payment defects, including a negative payment that incorrectly increased the account balance.
 
 ### [Selenium UI Automation Framework](https://github.com/abuyanovski/qa-automation-framework)
 
@@ -88,7 +88,7 @@ QA and technical operations professional with experience in equipment audits, tr
 
 - Worked from technical drawings and customer requirements, identified installation problems, and coordinated corrections with project teams.
 
-## Education and Certifications
+## Certifications and Professional Development
 
 - Certified Software QA Professional – QASV Institute
 - Selenium Python Automation Testing and Frameworks – Coursera
