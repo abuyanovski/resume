@@ -1,16 +1,16 @@
-@page { size: Letter; margin: 0.58in 0.65in 0.58in; }
-html { font-family: 'DejaVu Sans', sans-serif; font-size: 9.3pt; color: #253343; line-height: 1.35; }
+@page { size: Letter; margin: 0.62in 0.69in; }
+html { font-family: 'DejaVu Sans', sans-serif; font-size: 9.3pt; color: #202d3a; line-height: 1.35; }
 body { margin: 0; max-width: none; }
-h1 { font-size: 27pt; color: #152c47; font-weight: 700; letter-spacing: -0.6pt; margin: 0 0 3pt; line-height: 1.12; }
-h1 + p { font-size: 12pt; color: #315b7e; margin: 0 0 5pt; }
+h1 { font-size: 30pt; color: #142c46; font-weight: 700; letter-spacing: -0.8pt; margin: 0 0 4pt; line-height: 1.12; }
+h1 + p { font-size: 11pt; color: #245e83; margin: 0 0 9pt; }
 h1 + p + p, h1 + p + p + p { font-size: 9pt; margin: 0 0 3pt; }
-h2 { font-size: 11.2pt; color: #152c47; text-transform: uppercase; letter-spacing: 0.65pt; border-bottom: 0.7pt solid #aabacb; padding: 0 0 3pt; margin: 13pt 0 6pt; break-after: avoid; }
-h3 { font-size: 10.4pt; color: #152c47; margin: 7pt 0 2pt; break-after: avoid; }
+h1 + p + p + p { border-bottom: 2pt solid #245e83; padding-bottom: 10pt; }
+h2 { font-size: 11.5pt; color: #142c46; text-transform: uppercase; letter-spacing: 0.7pt; border-bottom: 0.6pt solid #b2c4d2; padding: 0 0 4pt; margin: 11pt 0 5pt; break-after: avoid; }
+h3 { font-size: 10.6pt; color: #142c46; margin: 7pt 0 2pt; break-after: avoid; }
 p { margin: 0 0 4pt; orphans: 2; widows: 2; }
-h3 + p { break-after: avoid; }
-h3 + p + p { break-after: avoid; }
+h3 + p, h3 + p + p { break-after: avoid; }
 ul { margin: 3pt 0 6pt; padding-left: 14pt; }
 li { margin: 0 0 2.5pt; padding-left: 1pt; break-inside: avoid; }
-a { color: #255d8b; text-decoration: none; }
+a { color: #245e83; text-decoration: none; }
 em { color: #45576a; font-size: 9pt; }
 #professional-experience { break-before: page; margin-top: 0; }
