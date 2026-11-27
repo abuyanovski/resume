@@ -90,7 +90,6 @@ QA and technical operations professional with experience in equipment audits, tr
 
 ## Education and Certifications
 
-- Maestro University – Associate of Applied Science, Technology, 2026
 - Certified Software QA Professional – QASV Institute
 - Selenium Python Automation Testing and Frameworks – Coursera
 - API Testing with Postman and Swagger – Coursera
