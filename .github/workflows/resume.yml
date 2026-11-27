@@ -1,0 +1,29 @@
+name: Publish resume PDF
+on:
+  push:
+    branches: [main]
+    paths: ['README.md', 'scripts/**', '.github/workflows/resume.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-resume
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF tools
+        run: sudo apt-get update && sudo apt-get install -y pandoc weasyprint fonts-dejavu-core
+      - name: Build PDF
+        run: bash scripts/build-resume.sh
+      - name: Publish stable PDF download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view current >/dev/null 2>&1; then
+            gh release upload current dist/Anton-Buyanovski-Resume.pdf --clobber
+          else
+            gh release create current dist/Anton-Buyanovski-Resume.pdf --target "$GITHUB_SHA" --title "Current resume" --notes "Automatically generated from the resume Markdown on main."
+          fi
