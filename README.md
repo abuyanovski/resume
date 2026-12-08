@@ -23,15 +23,15 @@ QA automation and technical quality professional who builds Python test suites, 
 
 ## QA Projects and Portfolio
 
-### [ParaBank UI Automation](https://github.com/abuyanovski/Playwright-QA-Automation-Framework)
+### [Playwright QA Automation Framework (ParaBank)](https://github.com/abuyanovski/Playwright-QA-Automation-Framework)
 
 *Independent portfolio project | Python, Playwright, pytest | 2026*
 
-- Built six automated UI scenarios covering registration, authentication, bill payments, savings accounts, and transfers; parameterized invalid payments for nine pytest cases.
+- Built six UI scenarios with page objects covering registration, authentication, bill payments, savings accounts, and transfers; ten pytest cases, each with its own test customer.
 - Combined UI actions with authenticated API checks to verify balances and transaction history, including precise monetary assertions.
-- Configured headless Chromium CI in GitHub Actions and documented two invalid-payment defects, including a negative payment that incorrectly increased the account balance.
+- Configured headless Chromium CI in GitHub Actions, added retries for the demo's rate limiting, and documented four defects, including an invalid login that opened another customer's account.
 
-### [Selenium UI Automation Framework](https://github.com/abuyanovski/qa-automation-framework)
+### [Selenium QA Automation Framework (SauceDemo)](https://github.com/abuyanovski/qa-automation-framework)
 
 *Independent portfolio project | Python, Selenium, pytest | 2026*
 
